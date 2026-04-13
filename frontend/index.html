@@ -1,0 +1,719 @@
+<!--  This is the main HTML file for the frontend of the CV Accessibility Scorer project. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV Accessibility Scorer</title>
+
+  <!-- Google Fonts: Bebas Neue for display headings, DM Sans for body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  
+</head>
+
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <div class="header-inner">
+  <span class="logo-mark" aria-hidden="true">CV</span>
+  <div class="header-text">
+    <h1 class="site-title">Accessibility Scorer</h1>
+    <p class="site-tagline">Find out how readable, inclusive, and ATS-friendly your CV really is.</p>
+  </div>
+
+  <!-- Theme toggle button — pushed to the right by margin-left: auto on CSS -->
+  <button
+    id="theme-toggle"
+    class="theme-toggle"
+    type="button"
+    aria-label="Switch to light mode"
+    title="Toggle light/dark mode"
+  >
+    <!-- Moon icon — shown in dark mode -->
+    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+      fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round"
+      aria-hidden="true">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+    </svg>
+    <!-- Sun icon — shown in light mode -->
+    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+      fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round"
+      aria-hidden="true">
+      <circle cx="12" cy="12" r="5"/>
+      <line x1="12" y1="1" x2="12" y2="3"/>
+      <line x1="12" y1="21" x2="12" y2="23"/>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+      <line x1="1" y1="12" x2="3" y2="12"/>
+      <line x1="21" y1="12" x2="23" y2="12"/>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+    </svg>
+  </button>
+</div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ===================== HERO SECTION ===================== -->
+<section class="hero-section" aria-labelledby="hero-heading">
+  <div class="hero-inner">
+
+    <div class="hero-badges" aria-label="What this tool analyses">
+      <span class="hero-badge">Readability</span>
+      <span class="hero-badge">ATS Compatibility</span>
+      <span class="hero-badge">Bias Detection</span>
+      <span class="hero-badge">CV Structure</span>
+      <span class="hero-badge">Jargon</span>
+    </div>
+
+    <h2 id="hero-heading" class="hero-heading">
+      Does your CV work<br/>for you, or against you?
+    </h2>
+
+    <p class="hero-body">
+      Built for neurodiverse job seekers, including those with ADHD, dyslexia, and anxiety,
+      this tool analyses your CV across five dimensions and gives you a clear,
+      actionable accessibility score. <br> <strong> No jargon. No guesswork. Just honest feedback. </strong>
+    </p>
+
+    <div class="hero-stats" aria-label="Tool highlights">
+      <div class="hero-stat">
+        <span class="hero-stat-number">5</span>
+        <span class="hero-stat-label">Analysis pipelines</span>
+      </div>
+      <div class="hero-stat-divider" aria-hidden="true"></div>
+      <div class="hero-stat">
+        <span class="hero-stat-number">3</span>
+        <span class="hero-stat-label">File formats supported</span>
+      </div>
+      <div class="hero-stat-divider" aria-hidden="true"></div>
+      <div class="hero-stat">
+        <span class="hero-stat-number">0</span>
+        <span class="hero-stat-label">Files stored or shared</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Scroll nudge arrow -->
+  <div class="hero-scroll-nudge" aria-hidden="true">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </div>
+
+</section>
+
+<!-- ===================== HOW IT WORKS ===================== -->
+<section class="how-it-works" aria-labelledby="how-heading">
+  <div class="how-inner">
+
+    <h2 id="how-heading" class="section-heading">How it works</h2>
+    <p class="section-subheading">
+      Three steps. No account needed. No data stored.
+    </p>
+
+    <div class="steps-row">
+
+      <!-- Step 1 -->
+      <div class="step">
+        <div class="step-number" aria-hidden="true">01</div>
+        <div class="step-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="17 8 12 3 7 8"/>
+            <line x1="12" y1="3" x2="12" y2="15"/>
+          </svg>
+        </div>
+        <h3 class="step-title">Upload your CV</h3>
+        <p class="step-desc">
+          Drop in your CV as a PDF, DOCX, or plain text file. Your file never leaves your session.
+        </p>
+      </div>
+
+      <!-- Connector -->
+      <div class="step-connector" aria-hidden="true"></div>
+
+      <!-- Step 2 -->
+      <div class="step">
+        <div class="step-number" aria-hidden="true">02</div>
+        <div class="step-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </div>
+        <h3 class="step-title">We analyse it</h3>
+        <p class="step-desc">
+          Our five pipelines check readability, structure, jargon, bias language, and ATS compatibility.
+        </p>
+      </div>
+
+      <!-- Connector -->
+      <div class="step-connector" aria-hidden="true"></div>
+
+      <!-- Step 3 -->
+      <div class="step">
+        <div class="step-number" aria-hidden="true">03</div>
+        <div class="step-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+          </svg>
+        </div>
+        <h3 class="step-title">Get your report</h3>
+        <p class="step-desc">
+          Receive a clear accessibility score with prioritised, <br> plain-English recommendations.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== WHAT WE CHECK ===================== -->
+<section class="what-we-check" aria-labelledby="what-heading">
+  <div class="what-inner">
+
+    <h2 id="what-heading" class="section-heading">What we check</h2>
+    <p class="section-subheading">
+      Five evidence-based pipelines. Each one matters.
+    </p>
+
+    <div class="checks-grid">
+
+      <!-- 1. Readability -->
+      <div class="check-card">
+        <div class="check-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+          </svg>
+        </div>
+        <div class="check-content">
+          <h3 class="check-title">Readability</h3>
+          <p class="check-desc">
+            Measures how easy your CV is to read using the Flesch-Kincaid grade level.
+            Long sentences and complex words are flagged — because a hiring manager
+            skimming under time pressure needs to understand you instantly.
+          </p>
+        </div>
+      </div>
+
+      <!-- 2. Structure -->
+      <div class="check-card">
+        <div class="check-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="8" y1="6" x2="21" y2="6"/>
+            <line x1="8" y1="12" x2="21" y2="12"/>
+            <line x1="8" y1="18" x2="21" y2="18"/>
+            <line x1="3" y1="6" x2="3.01" y2="6"/>
+            <line x1="3" y1="12" x2="3.01" y2="12"/>
+            <line x1="3" y1="18" x2="3.01" y2="18"/>
+          </svg>
+        </div>
+        <div class="check-content">
+          <h3 class="check-title">Structure</h3>
+          <p class="check-desc">
+            Checks whether your CV uses clear headings, bullet points, and well-sized paragraphs.
+            Good structure helps both human readers and automated systems
+            navigate your experience without getting lost.
+          </p>
+        </div>
+      </div>
+
+      <!-- 3. Jargon -->
+      <div class="check-card">
+        <div class="check-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+        </div>
+        <div class="check-content">
+          <h3 class="check-title">Jargon</h3>
+          <p class="check-desc">
+            Flags corporate buzzwords and hollow phrases like "synergise", "thought leader",
+            and "results-driven". These terms dilute your message and can make your
+            CV harder to parse for both people and ATS systems.
+          </p>
+        </div>
+      </div>
+
+      <!-- 4. Bias Language -->
+      <div class="check-card">
+        <div class="check-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="8" x2="12" y2="12"/>
+            <line x1="12" y1="16" x2="12.01" y2="16"/>
+          </svg>
+        </div>
+        <div class="check-content">
+          <h3 class="check-title">Bias Language</h3>
+          <p class="check-desc">
+            Identifies gendered, ableist, or exclusionary language that may unconsciously
+            signal you don't belong in a role. Removing these terms makes your CV
+            more inclusive and more competitive.
+          </p>
+        </div>
+      </div>
+
+      <!-- 5. ATS Signals -->
+      <div class="check-card">
+        <div class="check-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+            <line x1="8" y1="21" x2="16" y2="21"/>
+            <line x1="12" y1="17" x2="12" y2="21"/>
+          </svg>
+        </div>
+        <div class="check-content">
+          <h3 class="check-title">ATS Signals</h3>
+          <p class="check-desc">
+            Checks whether your CV contains essential contact details, avoids
+            formatting that confuses applicant tracking systems, and doesn't
+            trigger keyword-stuffing penalties. Most CVs are screened by a robot before
+            a human ever sees them.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ACCESSIBILITY STATEMENT ===================== -->
+<section class="a11y-statement" aria-labelledby="a11y-heading">
+  <div class="a11y-inner">
+
+    <div class="a11y-icon" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="1.5"
+        stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"/>
+        <path d="M12 8v4l3 3"/>
+        <circle cx="12" cy="7" r="1" fill="currentColor"/>
+        <path d="M9 12h6"/>
+        <path d="M12 16v-4"/>
+        <path d="M8 12a4 4 0 1 0 8 0"/>
+      </svg>
+    </div>
+
+    <div class="a11y-content">
+      <h2 id="a11y-heading" class="a11y-heading">
+        Built accessible, by design
+      </h2>
+      <p class="a11y-body">
+        This tool meets <strong>WCAG 2.1 AA</strong> accessibility standards.
+        It is fully keyboard navigable, screen reader compatible, available in
+        light and dark mode, and uses typography and spacing informed by
+        dyslexia and ADHD research. We practise what we preach.
+      </p>
+    </div>
+
+    <div class="a11y-badges" aria-label="Accessibility features">
+      <span class="a11y-badge">⌨ Keyboard navigable</span>
+      <!-- <span class="a11y-badge">🔊 Screen reader friendly</span> -->  <!-- to be added -->
+      <span class="a11y-badge">◐ Light &amp; dark mode</span>
+      <span class="a11y-badge">✦ WCAG 2.1 AA</span>
+    </div>
+
+  </div>
+</section>
+
+    <!-- ===================== UPLOAD SECTION ===================== -->
+    <!--
+      This section is shown by default.
+      JavaScript will hide it and show the results section after a successful API response.
+    -->
+    <section id="upload-section" class="upload-section" aria-labelledby="upload-heading">
+
+      <div class="upload-card">
+        <h2 id="upload-heading" class="upload-heading">Upload your CV</h2>
+        <p class="upload-subtext">
+          Supports <strong>PDF</strong>, <strong>DOCX</strong>, and <strong>TXT</strong> files.
+          Your file is analysed locally and never stored.
+        </p>
+
+        <!--
+          The file drop zone.
+          - The <label> wraps the <input> so clicking anywhere in the zone triggers the file picker.
+          - The "for" attribute links the label to the input by ID, which is also accessible.
+          - aria-describedby points to the helper text below so screen readers read it together.
+        -->
+        <div
+          id="drop-zone"
+          class="drop-zone"
+          role="button"
+          tabindex="0"
+          aria-label="File upload area. Click or drag and drop a CV file here."
+        >
+          <div class="drop-zone-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="17 8 12 3 7 8"/>
+              <line x1="12" y1="3" x2="12" y2="15"/>
+            </svg>
+          </div>
+
+          <p class="drop-zone-text">
+            Drag &amp; drop your CV here, or
+            <label for="cv-file-input" class="file-label-link">browse to upload</label>
+          </p>
+
+          <!--
+            The actual file input is visually hidden but remains accessible.
+            "accept" restricts the file picker to supported types (not a security measure — the API validates too).
+          -->
+          <input
+            type="file"
+            id="cv-file-input"
+            name="cv_file"
+            accept=".pdf,.docx,.txt"
+            class="visually-hidden"
+            aria-describedby="file-format-hint"
+          />
+
+          <p id="file-format-hint" class="drop-zone-hint">PDF, DOCX, or TXT · Max 16 MB</p>
+
+          <!-- Shows the selected filename once a file is chosen -->
+          <p id="selected-file-name" class="selected-file-name" aria-live="polite"></p>
+        </div>
+
+        <!-- Submit button — disabled until a file is selected (JavaScript controls this) -->
+        <button
+          type="button"
+          id="analyse-btn"
+          class="btn btn-primary"
+          disabled
+          aria-disabled="true"
+        >
+          Analyse CV
+        </button>
+
+        <!-- Error message area — hidden by default, shown by JavaScript on API errors -->
+        <div
+          id="error-banner"
+          class="error-banner"
+          role="alert"
+          aria-live="assertive"
+          hidden
+        >
+          <span class="error-icon" aria-hidden="true">⚠</span>
+          <p id="error-message" class="error-message-text"></p>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- ===================== LOADING SECTION ===================== -->
+    <!--
+      Hidden by default.
+      Shown by JavaScript while the API request is in flight.
+      aria-live="polite" means screen readers will announce the loading message.
+    -->
+    <section id="loading-section" class="loading-section" aria-live="polite" hidden>
+      <div class="loading-inner">
+        <div class="loading-spinner" aria-hidden="true"></div>
+        <p class="loading-text">Analysing your CV…</p>
+        <p class="loading-subtext">This usually takes a few seconds.</p>
+      </div>
+    </section>
+
+
+    <!-- ===================== RESULTS SECTION ===================== -->
+    <!--
+      Hidden by default.
+      Shown by JavaScript after a successful API response.
+      aria-live="polite" ensures screen readers announce the results when they appear.
+    -->
+    <section
+      id="results-section"
+      class="results-section"
+      aria-labelledby="results-heading"
+      aria-live="polite"
+      hidden
+    >
+
+    <!-- Word count strip -->
+      <div class="word-count-strip">
+          <span class="word-count-label">Word count</span>
+          <span id="word-count-number" class="word-count-number">—</span>
+          <span class="word-count-note" id="word-count-note"></span>
+      </div>
+
+      <!-- Overall score hero -->
+      <div class="overall-card">
+        <div class="overall-left">
+          <h2 id="results-heading" class="results-heading">Your Results</h2>
+          <p class="overall-label">Overall accessibility score</p>
+          <!-- Populated by JavaScript -->
+          <div class="overall-score-display">
+            <span id="overall-score-number" class="overall-score-number">—</span>
+            <span class="overall-score-denom">/100</span>
+          </div>
+          <!-- Grade badge: "excellent", "good", "fair", "poor" -->
+          <span id="overall-grade-badge" class="grade-badge">—</span>
+        </div>
+
+        <div class="overall-right">
+          <!-- Top-level feedback bullet points, populated by JavaScript -->
+          <h3 class="feedback-heading">Key findings</h3>
+          <ul id="overall-feedback-list" class="feedback-list" aria-label="Key feedback points">
+            <!-- <li> items injected by JavaScript -->
+          </ul>
+        </div>
+      </div>
+
+      <!-- Five analyser score cards -->
+      <div class="analyser-grid" aria-label="Detailed analyser scores">
+
+        <!--
+          Each card follows the same pattern:
+          - A title and numeric score at the top
+          - A progress bar showing the score visually
+          - A list of feedback points for that analyser
+          All IDs are referenced by JavaScript to inject real data.
+        -->
+
+        <!-- 1. Structure -->
+        <article class="analyser-card" aria-labelledby="structure-title">
+          <div class="analyser-card-header">
+            <h3 id="structure-title" class="analyser-title">Structure</h3>
+            <span id="structure-score" class="analyser-score-number">—</span>
+          </div>
+          <div class="progress-track" role="progressbar"
+            aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"
+            aria-label="Structure score">
+            <div id="structure-bar" class="progress-fill" style="width: 0%"></div>
+          </div>
+          <ul id="structure-feedback" class="analyser-feedback-list" aria-label="Structure feedback">
+          </ul>
+        </article>
+
+        <!-- 2. Readability -->
+        <article class="analyser-card" aria-labelledby="readability-title">
+          <div class="analyser-card-header">
+            <h3 id="readability-title" class="analyser-title">Readability</h3>
+            <span id="readability-score" class="analyser-score-number">—</span>
+          </div>
+          <div class="progress-track" role="progressbar"
+            aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"
+            aria-label="Readability score">
+            <div id="readability-bar" class="progress-fill" style="width: 0%"></div>
+          </div>
+          <ul id="readability-feedback" class="analyser-feedback-list" aria-label="Readability feedback">
+          </ul>
+        </article>
+
+        <!-- 3. Jargon -->
+        <article class="analyser-card" aria-labelledby="jargon-title">
+          <div class="analyser-card-header">
+            <h3 id="jargon-title" class="analyser-title">Jargon</h3>
+            <span id="jargon-score" class="analyser-score-number">—</span>
+          </div>
+          <div class="progress-track" role="progressbar"
+            aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"
+            aria-label="Jargon score">
+            <div id="jargon-bar" class="progress-fill" style="width: 0%"></div>
+          </div>
+          <ul id="jargon-feedback" class="analyser-feedback-list" aria-label="Jargon feedback">
+          </ul>
+          <!-- Jargon term tags — populated by JavaScript if jargon was found -->
+            <div id="jargon-tags" class="jargon-tags" aria-label="Jargon terms found" hidden></div>
+        </article>
+
+        <!-- 4. Bias Language -->
+        <article class="analyser-card" aria-labelledby="bias-title">
+          <div class="analyser-card-header">
+            <h3 id="bias-title" class="analyser-title">Bias Language</h3>
+            <span id="bias-score" class="analyser-score-number">—</span>
+          </div>
+          <div class="progress-track" role="progressbar"
+            aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"
+            aria-label="Bias language score">
+            <div id="bias-bar" class="progress-fill" style="width: 0%"></div>
+          </div>
+          <ul id="bias-feedback" class="analyser-feedback-list" aria-label="Bias language feedback">
+          </ul>
+        </article>
+
+        <!-- 5. ATS Signals -->
+        <article class="analyser-card" aria-labelledby="ats-title">
+          <div class="analyser-card-header">
+            <h3 id="ats-title" class="analyser-title">ATS Signals</h3>
+            <span id="ats-score" class="analyser-score-number">—</span>
+          </div>
+          <div class="progress-track" role="progressbar"
+            aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"
+            aria-label="ATS signals score">
+            <div id="ats-bar" class="progress-fill" style="width: 0%"></div>
+          </div>
+          <ul id="ats-feedback" class="analyser-feedback-list" aria-label="ATS signals feedback">
+          </ul>
+          <!-- ATS detail indicators — populated by JavaScript -->
+            <div id="ats-details" class="ats-details" aria-label="ATS signal details"></div>
+        </article>
+
+      </div>
+      <!-- end .analyser-grid -->
+
+      <!-- Parser warnings — only shown if the API returns any -->
+      <div id="parser-warnings-section" class="parser-warnings-section" hidden>
+        <h3 class="parser-warnings-heading">Parser warnings</h3>
+        <ul id="parser-warnings-list" class="parser-warnings-list" aria-label="Parser warnings">
+        </ul>
+      </div>
+
+
+      <!-- What to do next -->
+<div class="next-steps">
+  <h3 class="next-steps-heading">What to do next</h3>
+  <div class="next-steps-grid">
+    <div class="next-step-card">
+      <span class="next-step-icon" aria-hidden="true">📋</span>
+      <h4 class="next-step-title">Work through the feedback</h4>
+      <p class="next-step-desc">
+        Start with the lowest-scoring analyser and address each feedback point one at a time.
+        Small, focused edits add up quickly.
+      </p>
+    </div>
+    <div class="next-step-card">
+      <span class="next-step-icon" aria-hidden="true">🔁</span>
+      <h4 class="next-step-title">Re-upload after editing</h4>
+      <p class="next-step-desc">
+        Once you've made changes, upload your updated CV to see how your score improves.
+        Aim for a score of 75 or above across all five areas.
+      </p>
+    </div>
+    <div class="next-step-card">
+      <span class="next-step-icon" aria-hidden="true">🎯</span>
+      <h4 class="next-step-title">Tailor for each role</h4>
+      <p class="next-step-desc">
+        A great CV is never fully generic. Use the ATS feedback to align your language
+        with the specific job description you are applying for.
+      </p>
+    </div>
+  </div>
+</div>
+
+      <!-- Analyse another CV button -->
+      <div class="results-footer">
+        <button type="button" id="reset-btn" class="btn btn-secondary">
+          Analyse another CV
+        </button>
+      </div>
+
+    </section>
+    <!-- end #results-section -->
+
+  </main>
+
+  <footer class="site-footer">
+  <div class="footer-inner">
+
+    <div class="footer-brand">
+      <span class="footer-logo-mark" aria-hidden="true">CV</span>
+      <div>
+        <p class="footer-brand-name">Accessibility Scorer</p>
+        <p class="footer-brand-desc">
+          Built for neurodiverse job seekers. Free to use, forever.
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-links">
+
+      <div class="footer-col">
+        <h4 class="footer-col-heading">Privacy</h4>
+        <p class="footer-privacy-note">
+          Your CV is never stored, logged, or shared. Every analysis runs
+          in your session only and is discarded the moment you close the page.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col-heading">Accessibility</h4>
+        <p class="footer-privacy-note">
+          This tool is built to WCAG 2.1 AA standards. The same standard
+          we encourage your CV to meet. Keyboard navigable, screen reader
+          friendly, and available in light and dark mode.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col-heading">Project</h4>
+        <ul class="footer-nav">
+          <li>
+            <a
+              href="https://github.com/seifhassan2"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-link"
+              aria-label="View source code on GitHub (opens in new tab)"
+            >
+              <!-- GitHub icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true" class="footer-link-icon">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35
+                  6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91
+                  1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09
+                  1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3
+                  6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+              </svg>
+              View on GitHub
+            </a>
+          </li>
+         
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p class="footer-bottom-text">
+      CV Accessibility Scorer open source, built with care.
+    </p>
+  </div>
+
+</footer>
+
+  <script src="js/app.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "gender_coded": [
+    "rockstar", "ninja", "guru", "wizard", "dominate",
+    "aggressive", "manpower", "chairman", "manmade", "salesman"
+  ],
+  "age_coded": [
+    "digital native", "young and hungry", "fresh graduate preferred",
+    "recent graduate preferred", "youthful", "new grad"
+  ],
+  "exclusionary": [
+    "culture fit", "beer fridge", "ping pong", "foosball",
+    "work hard play hard", "hustle", "10x engineer", "10x developer",
+    "we are a family", "must be passionate"
+  ],
+  "ability_coded": [
+    "must be able to stand", "physically demanding",
+    "lift up to", "high pressure environment"
+  ]
+}
